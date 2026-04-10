@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Video</title>
+
+  <link rel="stylesheet" href="video.css">
+
+</head>
+
+<body>
+  <!-- ======= Multiple Video Selector ======= -->
+   <div id="selector">
+    
+   </div>
+  <!-- ======= PAGE WRAPPER ======= -->
+  <div class="page">
+
+    <!-- ======= HEADING ======= -->
+    <h1 class="title">YOUR CIMA</h1>
+
+    <!-- ======= VIDEO WRAPPER ======= -->
+    <div class="video-wrapper">
+      <!-- This image will be used as the poster for the video when it's paused or before it starts -->
+      <img id="audioImage" src="./cover.jpg" style="display:none;" />
+      <!-- ======= THE VIDEO ELEMENT ======= -->
+      <video id="myVideo" class="video-screen" preload="metadata">
+
+        <source src="./test.mp4" type="video/mp4" id="source">
+
+        Your browser does not support the video tag.
+
+      </video>
+      <!-- End of <video> -->
+
+      <!-- ======= CONTROLS BAR ======= -->
+        <div class="controls">
+
+            <!-- Play / Pause Button -->
+            <button id="playBtn" class="btn">▶ Play</button>
+
+            <!-- Mute / Unmute Button -->
+            <button id="muteBtn" class="btn">🔊 Mute</button>
+            <!-- Another button — same idea, different id and label -->
+
+            <!-- Rewind 5 seconds -->
+            <button id="rewindBtn" class="btn">↩ -5s</button>
+
+            <!-- Forward 5 seconds -->
+            <button id="forwardBtn" class="btn">+5s ↪</button>
+
+            <!-- Volume Slider -->
+            <div class="control-group">
+            <label for="volBar" class="label">Volume</label>
+            <input type="range" id="volBar" class="slider" 
+                   min="0" max="1" step="0.05" value="1">
+            </div>
+
+            <!-- Speed Selector -->
+            <div class="control-group">
+            <label for="speedSelect" class="label">Speed</label>
+            <select id="speedSelect" class="select">
+                <option value="0.5">0.5×</option>
+                <option value="1" selected>1× (Normal)</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+            </select>
+            </div>
+
+        </div>
+
+        <div class="progress-row">
+
+            <span id="currentTime" class="time">0:00</span>
+            <input type="range" id="progressBar" class="progress-bar" min="0" 
+                   max="100" value="0" step="0.1">
+            <span id="duration" class="time">0:00</span>    
+        </div>
+        
+      <!-- End of .progress-row -->
+
+    </div>
+    <!-- End of .video-wrapper -->
+
+  </div>
+  <!-- End of .page -->
+ 
+  <script src="script.js"></script>
+
+</body>
+</html>
